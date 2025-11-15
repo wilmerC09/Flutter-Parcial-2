@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566284709216",
+    "project_id": "disp-moviles-2143f",
+    "storage_bucket": "disp-moviles-2143f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566284709216:android:444b260aafcf5f3d5c0205",
+        "android_client_info": {
+          "package_name": "com.example.segundo_parcial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4MCw9e0C6HBGjUrjWPTotGipQUz04W40"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
